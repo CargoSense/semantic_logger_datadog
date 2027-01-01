@@ -28,5 +28,5 @@ Gem::Specification.new do |spec|
     "source_code_uri" => "#{spec.homepage}/tree/v#{spec.version}",
   }
 
-  spec.add_dependency "semantic_logger", "~> 5.1"
+  spec.add_dependency "semantic_logger", ">= 5.1", "< 7.0"
 end
